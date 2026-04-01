@@ -6,24 +6,26 @@
 <title>Jaqueline Psicopedagoga</title>
 
 <style>
-* { margin:0; padding:0; box-sizing:border-box; font-family:Arial; }
+* { margin:0; padding:0; box-sizing:border-box; font-family:Arial, sans-serif; }
 
-body { background:#f5f5f5; }
+body { background:#f5f5f5; line-height:1.6; }
 
 nav {
   position:fixed;
   width:100%;
   background:#fff;
-  padding:15px;
+  padding:15px 20px;
   display:flex;
   justify-content:space-between;
+  align-items:center;
   box-shadow:0 2px 10px rgba(0,0,0,0.1);
   z-index:100;
 }
 
-nav a { margin-left:15px; text-decoration:none; color:#333; }
+nav a { margin-left:15px; text-decoration:none; color:#333; font-weight:bold; }
+nav a:hover { color:#4CAF50; }
 
-section { padding:80px 20px; text-align:center; }
+section { padding:100px 20px; text-align:center; }
 
 .hero {
   height:100vh;
@@ -34,9 +36,10 @@ section { padding:80px 20px; text-align:center; }
 }
 
 .box {
-  background:rgba(255,255,255,0.9);
+  background:rgba(255,255,255,0.95);
   padding:40px;
   border-radius:20px;
+  max-width:600px;
 }
 
 .btn {
@@ -45,7 +48,11 @@ section { padding:80px 20px; text-align:center; }
   padding:15px 25px;
   border-radius:30px;
   text-decoration:none;
+  display:inline-block;
+  margin-top:15px;
 }
+
+.btn:hover { background:#45a049; }
 
 .whatsapp {
   position:fixed;
@@ -55,7 +62,16 @@ section { padding:80px 20px; text-align:center; }
   color:white;
   padding:15px;
   border-radius:50%;
+  font-size:22px;
+  text-decoration:none;
+  text-align:center;
 }
+
+section#servicos { background:#eee; }
+
+h2 { margin-bottom:20px; font-size:28px; color:#333; }
+p { font-size:18px; margin-bottom:15px; color:#555; }
+
 </style>
 </head>
 
@@ -82,19 +98,22 @@ section { padding:80px 20px; text-align:center; }
 <section id="sobre">
   <h2>Sobre</h2>
   <p>Sou psicopedagoga especializada no desenvolvimento infantil, ajudando crianças a superarem dificuldades e evoluírem.</p>
+  <p>Atendimento humanizado e personalizado para cada criança.</p>
 </section>
 
-<section id="servicos" style="background:#eee;">
+<section id="servicos">
   <h2>Serviços</h2>
   <p>✔️ Avaliação psicopedagógica</p>
   <p>✔️ Intervenção infantil</p>
   <p>✔️ Acompanhamento escolar</p>
+  <p>✔️ Orientação para famílias e professores</p>
 </section>
 
 <section id="contato">
   <h2>Contato</h2>
-  <p>📍 Atendimento presencial</p>
+  <p>📍 Atendimento presencial em [Sua cidade]</p>
   <p>📞 (48) 99646-1679</p>
+  <p>✉️ jaqueline@exemplo.com</p>
 </section>
 
 <a class="whatsapp" href="https://wa.me/5548996461679">💬</a>
